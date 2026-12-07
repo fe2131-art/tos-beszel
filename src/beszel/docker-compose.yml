@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: henrygd/beszel:0.21.2
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Beszel hub stores its database and settings in /beszel_data
+      # (PocketBase). The host path follows the TOS convention used
+      # by the other apps in this series.
+      - /Volume1/DockerAppData/__APP_ID__/data:/beszel_data
+    ports:
+      - "18090:8090"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      # The image is built FROM scratch: it ships no shell, curl or
+      # wget, so no HTTP probe can run inside the container. The only
+      # executable is the beszel binary itself; the healthcheck is
+      # the upstream-recommended binary self-probe (see the hub
+      # docker-compose.yml in the Beszel repository), which queries
+      # the hub's /api/health endpoint.
+      test: ["CMD", "/beszel", "health", "--url", "http://localhost:8090"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18090
+    protocol: http

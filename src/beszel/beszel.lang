@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Beszel TOS 7 Docker application.
+# File name MUST be: beszel.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel 是为 TerraMaster NAS 打造的轻量级服务器监控中心。在友好的网页界面中查看 CPU、内存、磁盘和 Docker 统计数据、历史图表与告警。基于 Beszel 官方 Docker 镜像（MIT 许可证）打包。首次使用时请在网页界面中创建管理员账号，未设置默认密码。在其他机器上安装 Beszel 代理即可将其接入，本 NAS 上的中心会收集它们的统计数据。"
+
+[zh-hk]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel 是為 TerraMaster NAS 打造的輕量級伺服器監控中心。在友好的網頁介面中查看 CPU、記憶體、磁碟和 Docker 統計數據、歷史圖表與警示。基於 Beszel 官方 Docker 映像（MIT 授權）打包。首次使用時請在網頁介面中建立管理員帳號，未設定預設密碼。在其他機器上安裝 Beszel 代理即可將其接入，本 NAS 上的中心會收集它們的統計數據。"
+
+[en-us]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[ko-kr]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel은 TerraMaster NAS를 위한 가벼운 서버 모니터링 허브입니다. 친숙한 웹 인터페이스에서 CPU, 메모리, 디스크 및 Docker 통계를 기록 차트와 알림과 함께 확인할 수 있습니다. 공식 Beszel Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 처음 사용할 때 웹 UI에서 관리자 계정을 만드세요. 기본 비밀번호는 설정되어 있지 않습니다. 다른 머신에는 Beszel 에이전트를 설치해 연결하면, 이 NAS의 허브가 그 통계도 수집합니다."
+
+[ja-jp]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel は TerraMaster NAS 向けの軽量サーバー監視ハブです。CPU・メモリ・ディスク・Docker の統計を、履歴チャートとアラート付きの使いやすい Web 画面で確認できます。公式 Beszel Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回は Web UI で管理者アカウントを作成してください。既定のパスワードはありません。他のマシンは Beszel エージェントを入れることで接続でき、この NAS 上のハブがその統計も収集します。"
+
+[de-de]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel ist ein schlanker Server-Monitoring-Hub für Ihr TerraMaster NAS. Beobachten Sie CPU-, Speicher-, Festplatten- und Docker-Statistiken mit Verlaufsgrafiken und Warnungen in einer benutzerfreundlichen Weboberfläche. Paketiert aus dem offiziellen Beszel-Docker-Image (MIT-Lizenz). Legen Sie bei der ersten Verwendung ein Administratorkonto in der Weboberfläche an — es ist kein Standardpasswort gesetzt. Verbinden Sie weitere Rechner, indem Sie dort den Beszel-Agent installieren; der Hub auf diesem NAS sammelt dann auch deren Statistiken."
+
+[fr-fr]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel est un hub de surveillance de serveurs léger pour votre NAS TerraMaster. Suivez les statistiques CPU, mémoire, disque et Docker avec des graphiques historiques et des alertes dans une interface Web conviviale. Package créé à partir de l'image Docker officielle Beszel (licence MIT). Lors de la première utilisation, créez un compte administrateur dans l'interface Web — aucun mot de passe par défaut n'est défini. Connectez d'autres machines en y installant l'agent Beszel ; le hub de ce NAS collecte alors aussi leurs statistiques."
+
+[it-it]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel è un hub leggero di monitoraggio server per il tuo NAS TerraMaster. Osserva le statistiche di CPU, memoria, disco e Docker con grafici storici e avvisi in un'interfaccia Web intuitiva. Pacchetto basato sull'immagine Docker ufficiale di Beszel (licenza MIT). Al primo utilizzo, crea un account amministratore nell'interfaccia Web: non è impostata alcuna password predefinita. Collega altre macchine installandovi l'agente Beszel; l'hub su questo NAS raccoglierà anche le loro statistiche."
+
+[es-es]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel es un centro ligero de monitorización de servidores para tu NAS TerraMaster. Observa las estadísticas de CPU, memoria, disco y Docker con gráficos históricos y alertas en una interfaz web sencilla. Empaquetado desde la imagen Docker oficial de Beszel (licencia MIT). La primera vez, crea una cuenta de administrador en la interfaz web: no hay ninguna contraseña predeterminada. Conecta otras máquinas instalando en ellas el agente Beszel; el hub de este NAS recogerá también sus estadísticas."
+
+[hu-hu]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "A Beszel egy könnyű szerverfigyelő központ a TerraMaster NAS-hoz. Kövesse nyomon a CPU, a memória, a lemez és a Docker statisztikáit előzménydiagramokkal és riasztásokkal, barátságos webes felületen. A hivatalos Beszel Docker-kép (MIT licenc) alapján csomagolva. Első használatkor hozzon létre egy rendszergazdai fiókot a webes felületen — nincs beállított alapértelmezett jelszó. Más gépeket a Beszel ügynök telepítésével csatlakoztathat; az ezen a NAS-on futó központ azok statisztikáit is gyűjti."
+
+[pl-pl]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel to lekki hub monitorowania serwerów dla Twojego NAS TerraMaster. Obserwuj statystyki CPU, pamięci, dysku i Dockera z wykresami historycznymi i alertami w przyjaznym interfejsie internetowym. Spakowano na podstawie oficjalnego obrazu Docker Beszel (licencja MIT). Przy pierwszym użyciu utwórz konto administratora w interfejsie internetowym — nie ustawiono domyślnego hasła. Podłącz inne maszyny, instalując na nich agenta Beszel; hub na tym NAS będzie zbierać także ich statystyki."
+
+[tr-tr]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel, TerraMaster NAS'ınız için hafif bir sunucu izleme merkezidir. CPU, bellek, disk ve Docker istatistiklerini geçmiş grafikleri ve uyarılarıyla kullanıcı dostu bir web arayüzünde izleyin. Resmi Beszel Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk kullanımda web arayüzünde bir yönetici hesabı oluşturun — varsayılan parola tanımlı değildir. Diğer makineleri üzerlerine Beszel aracısı kurarak bağlayın; bu NAS'taki merkez onların istatistiklerini de toplar."
+
+[ru-ru]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel — это лёгкий центр мониторинга серверов для вашего NAS TerraMaster. Следите за статистикой CPU, памяти, диска и Docker с историческими графиками и оповещениями в удобном веб-интерфейсе. Пакет собран из официального Docker-образа Beszel (лицензия MIT). При первом использовании создайте учётную запись администратора в веб-интерфейсе — пароль по умолчанию не задан. Подключайте другие машины, устанавливая на них агент Beszel; хаб на этом NAS будет собирать и их статистику."
+
+[pt-pt]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "O Beszel é um hub leve de monitorização de servidores para o seu NAS TerraMaster. Acompanhe as estatísticas de CPU, memória, disco e Docker com gráficos históricos e alertas numa interface Web amigável. Empacotado a partir da imagem Docker oficial do Beszel (licença MIT). Na primeira utilização, crie uma conta de administrador na interface Web — não existe nenhuma palavra-passe predefinida. Ligue outras máquinas instalando nelas o agente Beszel; o hub neste NAS recolhe também as estatísticas delas."
+
+[cs-cz]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[da-dk]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[nl-nl]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[nb-no]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[sv-se]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[el-gr]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[ro-ro]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[th-th]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[vi-vn]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[id-id]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[ar-sa]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
+
+[he-il]
+name = "Beszel"
+auth = "__PUBLISHER__"
+descript = "Beszel is a lightweight server monitoring hub for your TerraMaster NAS. Watch CPU, memory, disk and Docker stats with historical charts and alerts in a friendly web interface. Packaged from the official Beszel Docker image (MIT license). On first use, create an admin account in the web UI — no default password is set. Connect other machines by installing the Beszel agent on them; the hub on this NAS collects their stats too."
