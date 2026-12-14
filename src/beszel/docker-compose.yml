@@ -4,11 +4,13 @@ services:
   __APP_ID__:
     image: henrygd/beszel:0.21.2
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # Beszel hub stores its database and settings in /beszel_data
+    # (PocketBase). The host path follows the TOS convention used
+    # by the other apps in this series.
     volumes:
-      # Beszel hub stores its database and settings in /beszel_data
-      # (PocketBase). The host path follows the TOS convention used
-      # by the other apps in this series.
       - /Volume1/DockerAppData/__APP_ID__/data:/beszel_data
     ports:
       - "18090:8090"
